@@ -13,11 +13,13 @@ test result: ok. 0 passed; 0 failed; 0 ignored; 1 measured; 0 filtered out; fini
      Running unittests (target/release/deps/serialize_empty_trailers-3d133c3f6544c944)
 
 running 3 tests
-test bench_serialize_full                     ... bench:         702 ns/iter (+/- 199)
-test bench_serialize_no_envelope_empty_vec    ... bench:         618 ns/iter (+/- 70)
-test bench_serialize_no_envelope_reserved_vec ... bench:         515 ns/iter (+/- 111)
+test bench_serialize_full                     ... bench:         578 ns/iter (+/- 27)
+test bench_serialize_no_envelope_empty_vec    ... bench:         608 ns/iter (+/- 137)
+test bench_serialize_no_envelope_reserved_vec ... bench:         425 ns/iter (+/- 16)
 
-test result: ok. 0 passed; 0 failed; 0 ignored; 3 measured; 0 filtered out; finished in 7.07s
+test result: ok. 0 passed; 0 failed; 0 ignored; 3 measured; 0 filtered out; finished in 8.13s
+
+     Running unittests (target/release/deps/openfix_spec_generator-ffcde3dfaef32a35)
 ```
 
 
